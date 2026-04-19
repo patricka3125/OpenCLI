@@ -14636,6 +14636,44 @@
     "navigateBefore": "https://www.tiktok.com"
   },
   {
+    "site": "twitch",
+    "name": "search-videos",
+    "description": "Search Twitch VODs by keyword (hard cap 15 results)",
+    "domain": "www.twitch.tv",
+    "strategy": "cookie",
+    "browser": true,
+    "args": [
+      {
+        "name": "query",
+        "type": "string",
+        "required": true,
+        "positional": true,
+        "help": "Search query"
+      },
+      {
+        "name": "limit",
+        "type": "int",
+        "default": 15,
+        "required": false,
+        "help": "Max results (hard cap 15)"
+      }
+    ],
+    "columns": [
+      "rank",
+      "title",
+      "channel",
+      "category",
+      "duration",
+      "views",
+      "published",
+      "url"
+    ],
+    "type": "js",
+    "modulePath": "twitch/search-videos.js",
+    "sourceFile": "twitch/search-videos.js",
+    "navigateBefore": "https://www.twitch.tv"
+  },
+  {
     "site": "twitter",
     "name": "accept",
     "description": "Auto-accept DM requests containing specific keywords",
